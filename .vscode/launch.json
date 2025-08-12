@@ -1,0 +1,98 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "vcxclient",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "deviceId": "chrome"
+        },
+        {
+            "name": "vcxclient (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "vcxclient (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+          "name": "vcxclient (renew mode)",
+          "request": "launch",
+          "type": "dart",
+          "program": "lib/main.dart",
+          "flutterMode": "debug",
+
+        },
+        {
+          "name": "vcxclient (renew mode profile mode)",
+          "request": "launch",
+          "type": "dart",
+          "flutterMode": "profile",
+          "args": ["--dart-define=BUILD_TYPE=renew"]
+        },
+        {
+          "name": "vcxclient (renew mode release mode)",
+          "request": "launch",
+          "type": "dart",
+          "program": "lib/main.dart",
+          "flutterMode": "release",
+          "args": ["--dart-define=BUILD_TYPE=renew"]
+      },
+      {
+        "name": "vcxclient (renew mode mobile)",
+        "request": "launch",
+        "type": "dart",
+        "program": "lib/main.dart",
+        "flutterMode": "debug",
+        "args": ["--dart-define=BUILD_TYPE=renew"]
+      },
+        {
+            "name": "vcxmodule",
+            "cwd": "vcxmodule",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "vcxmodule (profile mode)",
+            "cwd": "vcxmodule",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "vcxmodule (release mode)",
+            "cwd": "vcxmodule",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "cxtoolkit",
+            "cwd": "vcxmodule/cxtoolkit",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "cxtoolkit (profile mode)",
+            "cwd": "vcxmodule/cxtoolkit",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "cxtoolkit (release mode)",
+            "cwd": "vcxmodule/cxtoolkit",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}

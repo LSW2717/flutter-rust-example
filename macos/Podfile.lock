@@ -1,0 +1,34 @@
+PODS:
+  - file_picker (0.0.1):
+    - FlutterMacOS
+  - flutter_image_compress_macos (1.0.0):
+    - FlutterMacOS
+  - FlutterMacOS (1.0.0)
+  - rust_lib_flutter_rust_example (0.0.1):
+    - FlutterMacOS
+
+DEPENDENCIES:
+  - file_picker (from `Flutter/ephemeral/.symlinks/plugins/file_picker/macos`)
+  - flutter_image_compress_macos (from `Flutter/ephemeral/.symlinks/plugins/flutter_image_compress_macos/macos`)
+  - FlutterMacOS (from `Flutter/ephemeral`)
+  - rust_lib_flutter_rust_example (from `Flutter/ephemeral/.symlinks/plugins/rust_lib_flutter_rust_example/macos`)
+
+EXTERNAL SOURCES:
+  file_picker:
+    :path: Flutter/ephemeral/.symlinks/plugins/file_picker/macos
+  flutter_image_compress_macos:
+    :path: Flutter/ephemeral/.symlinks/plugins/flutter_image_compress_macos/macos
+  FlutterMacOS:
+    :path: Flutter/ephemeral
+  rust_lib_flutter_rust_example:
+    :path: Flutter/ephemeral/.symlinks/plugins/rust_lib_flutter_rust_example/macos
+
+SPEC CHECKSUMS:
+  file_picker: 7584aae6fa07a041af2b36a2655122d42f578c1a
+  flutter_image_compress_macos: e68daf54bb4bf2144c580fd4d151c949cbf492f0
+  FlutterMacOS: 8f6f14fa908a6fb3fba0cd85dbd81ec4b251fb24
+  rust_lib_flutter_rust_example: d67bde51a06f0ee14e65f1d3587467a3fc1ecad4
+
+PODFILE CHECKSUM: 9ff5d87f23ea01c0610b44e6d7fb90382f652069
+
+COCOAPODS: 1.16.2
